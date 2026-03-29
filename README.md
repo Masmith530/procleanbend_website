@@ -1,16 +1,20 @@
-# cleaning_website
+# ProClean Bend Website
 
-A new Flutter project.
+Static marketing website for `procleanbend.com`, rebuilt in plain HTML, CSS, and JavaScript.
 
-## Getting Started
+## Local Preview
 
-This project is a starting point for a Flutter application.
+From the project root:
 
-A few resources to get you started if this is your first Flutter project:
+```bash
+python3 -m http.server 8000
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Then open `http://localhost:8000`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Structure
+
+- `index.html` contains the full one-page site.
+- `styles.css` handles layout, typography, color, and responsive behavior.
+- `script.js` powers the mobile menu, scroll reveals, active nav state, and Formspree submission.
+- `assets/` holds the site imagery and branding.

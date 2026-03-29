@@ -1,38 +1,336 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <!--
-    If you are serving your web app in a path other than the root, change the
-    href value below to reflect the base path you are serving from.
-
-    The path provided below has to start and end with a slash "/" in order for
-    it to work correctly.
-
-    For more details:
-    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
-
-    This is a placeholder for base href that will be replaced by the value of
-    the `--base-href` argument provided to `flutter build`.
-  -->
-  <base href="/">
-
   <meta charset="UTF-8">
-  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
-
-  <!-- iOS meta tags & icons -->
-  <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="Proclean Bend">
-  <link rel="apple-touch-icon" href="favicon.png">
-
-  <!-- Favicon -->
-  <link rel="icon" type="image/png" href="favicon.png"/>
-
-  <title>Proclean Bend</title>
-  <link rel="manifest" href="manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ProClean Bend | Commercial Cleaning in Central Oregon</title>
+  <meta
+    name="description"
+    content="ProClean Bend provides reliable commercial cleaning, deep cleaning, and vacation rental turnovers across Bend and Central Oregon."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&amp;family=Great+Vibes&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap"
+    rel="stylesheet"
+  >
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
 </head>
 <body>
-  <script src="flutter_bootstrap.js" async></script>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="ProClean Bend home">
+        <img class="brand__mark" src="assets/logo.png" alt="">
+        <span class="brand__text">
+          <span class="brand__script">ProClean Bend</span>
+          <span class="brand__tag">Commercial cleaning for businesses, rentals, and guest-ready spaces</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="button button--small" href="#contact">Request a Quote</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero__copy" data-reveal>
+          <p class="eyebrow">Central Oregon commercial cleaning</p>
+          <h1>First impressions start with a spotless space.</h1>
+          <p class="lede">
+            Reliable cleaning plans, detail-rich deep cleans, and efficient vacation turnovers
+            designed around your standards, your schedule, and the people walking through your doors.
+          </p>
+
+          <div class="hero__actions">
+            <a class="button" href="#contact">Get a Free Quote</a>
+            <a class="button button--ghost" href="#services">Explore Services</a>
+          </div>
+
+          <div class="hero__stats">
+            <article class="stat-card">
+              <strong>10+ years</strong>
+              <span>Serving Bend and surrounding Central Oregon communities</span>
+            </article>
+            <article class="stat-card">
+              <strong>Never missed</strong>
+              <span>A scheduled cleaning in the last decade of client care</span>
+            </article>
+            <article class="stat-card">
+              <strong>Flexible plans</strong>
+              <span>Daily, weekly, monthly, and turnover-ready scheduling</span>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero__media" data-reveal>
+          <div class="hero__photo-stack">
+            <figure class="hero__photo hero__photo--primary">
+              <img src="assets/office1.jpg" alt="Clean office interior with bright natural light">
+            </figure>
+            <div class="hero__note hero__note--trust">
+              <span class="hero__note-label">Trusted care</span>
+              <strong>Licensed, bonded, and insured</strong>
+            </div>
+            <div class="hero__note hero__note--service">
+              <span class="hero__note-label">Tailored service</span>
+              <strong>Commercial, deep-clean, and turnover support</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="spotlight section">
+        <div class="spotlight__panel" data-reveal>
+          <div class="section-heading section-heading--compact">
+            <p class="eyebrow">Why clients stay with us</p>
+            <h2>Consistent crews. Clear communication. Spaces that feel cared for.</h2>
+          </div>
+
+          <div class="pill-row">
+            <span class="pill">Locally owned and operated</span>
+            <span class="pill">Satisfaction guaranteed</span>
+            <span class="pill">Custom walkthrough before service begins</span>
+            <span class="pill">Strong communication every step of the way</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Services</p>
+          <h2>Commercial cleaning tailored to the spaces you actually run.</h2>
+          <p>
+            From polished offices to guest-ready short-term rentals, every plan is built around
+            what your property needs most and how you need it delivered.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <img src="assets/coffman.jpg" alt="Lobby area prepared after cleaning service">
+            <div class="service-card__body">
+              <p class="service-card__label">Signature service</p>
+              <h3>Full-Service Cleaning</h3>
+              <p>
+                Routine cleaning built around your space, your hours, and the kind of first
+                impression you want to leave every day.
+              </p>
+              <ul>
+                <li>Custom daily, weekly, or monthly plans</li>
+                <li>Touchpoints, glass, workstations, and common areas cleaned</li>
+                <li>Trash removal, floors, dusting, and restroom care handled consistently</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card service-card--offset" data-reveal>
+            <img src="assets/nwlobby.jpg" alt="Deep-cleaned commercial lobby seating area">
+            <div class="service-card__body">
+              <p class="service-card__label">Reset and refresh</p>
+              <h3>Deep Cleaning</h3>
+              <p>
+                When routine service is not enough, we target the buildup, corners, and overlooked
+                areas that benefit from a more thorough pass.
+              </p>
+              <ul>
+                <li>Trim, baseboards, vents, light fixtures, and edges detailed</li>
+                <li>Ideal for quarterly refreshes, seasonal resets, and post-event cleanup</li>
+                <li>Great for high-use spaces that need a visible reset</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <img src="assets/medchair.jpg" alt="Medical-style waiting room chair and clean flooring">
+            <div class="service-card__body">
+              <p class="service-card__label">Built around your needs</p>
+              <h3>Custom Requests</h3>
+              <p>
+                Special tasks, extra support, or one-time asks are easy to add when your property
+                has needs that go beyond the usual checklist.
+              </p>
+              <ul>
+                <li>Recurring extras added to routine visits</li>
+                <li>One-time requests handled with the same care as regular service</li>
+                <li>Flexible support for unique layouts and business needs</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="service-card service-card--offset" data-reveal>
+            <img src="assets/bed.jpg" alt="Vacation rental bedroom set for new guests">
+            <div class="service-card__body">
+              <p class="service-card__label">Guest-ready turnovers</p>
+              <h3>Vacation Rental Cleaning</h3>
+              <p>
+                Fast, polished Airbnb and short-term rental turnovers that help your next guest walk
+                into a calm, spotless, five-star-ready stay.
+              </p>
+              <ul>
+                <li>Surface, floor, kitchen, and bathroom cleaning between guests</li>
+                <li>Bed resets and restocking support when arranged</li>
+                <li>Flexible accommodations for guest-specific requests</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="process section">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">How it works</p>
+          <h2>A simple process that keeps service dependable.</h2>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-card" data-reveal>
+            <span>01</span>
+            <h3>Walkthrough and plan</h3>
+            <p>We start with your space, your priorities, and the schedule that actually works for your team or property.</p>
+          </article>
+          <article class="process-card" data-reveal>
+            <span>02</span>
+            <h3>Tailored service</h3>
+            <p>Your checklist is built around the surfaces, traffic, and expectations unique to your location.</p>
+          </article>
+          <article class="process-card" data-reveal>
+            <span>03</span>
+            <h3>Reliable follow-through</h3>
+            <p>We show up consistently, communicate clearly, and keep the standard high from one visit to the next.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="about__image" data-reveal>
+          <img src="assets/flower2.jpeg" alt="Fresh flowers arranged in a clean interior space">
+        </div>
+
+        <div class="about__content" data-reveal>
+          <p class="eyebrow">About ProClean Bend</p>
+          <h2>Built on reliability, trust, and the kind of detail people notice right away.</h2>
+          <p>
+            Founded here in Central Oregon, ProClean Bend is a locally owned and operated cleaning
+            company serving offices, commercial buildings, and vacation rentals with dependable care.
+          </p>
+          <p>
+            For the last decade, we have built our reputation on consistency, professionalism, and
+            communication that stays clear and easy. Every client gets a thoughtful plan, flexible
+            support, and a team that shows up ready to make the space shine.
+          </p>
+          <p>
+            Whether you need a polished office, a seasonal reset, or a quick Airbnb flip, the goal is
+            always the same: a space that feels fresh, prepared, and confidently maintained.
+          </p>
+
+          <div class="about__highlights">
+            <article>
+              <strong>Office spaces</strong>
+              <span>Clean, professional environments for teams and visitors.</span>
+            </article>
+            <article>
+              <strong>Commercial buildings</strong>
+              <span>Flexible plans that keep high-use spaces polished and reliable.</span>
+            </article>
+            <article>
+              <strong>Vacation rentals</strong>
+              <span>Turnover-ready service that helps every guest arrive to a great first impression.</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="testimonial section">
+        <div class="testimonial__card" data-reveal>
+          <p class="eyebrow">Client feedback</p>
+          <blockquote>
+            “We’ve used ProClean Bend for several years now. They’re consistent, detail-oriented, and
+            always communicate if anything comes up. Highly recommend.”
+          </blockquote>
+          <p class="testimonial__credit">Taylor, Office Manager in Bend, Oregon</p>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="contact__intro" data-reveal>
+          <p class="eyebrow">Contact</p>
+          <h2>Ready for a cleaner space?</h2>
+          <p>
+            Tell us a little about your property, your schedule, or the kind of support you need.
+            We’ll follow up with the right next step and a quote.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:tia@procleanbend.com">
+              <span>Email</span>
+              <strong>tia@procleanbend.com</strong>
+            </a>
+            <a class="contact-card" href="tel:15414109602">
+              <span>Call or text</span>
+              <strong>541-410-9602</strong>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact__form-wrap" data-reveal>
+          <form
+            class="quote-form"
+            id="quote-form"
+            action="https://formspree.io/f/xjkyadpe"
+            method="POST"
+          >
+            <input type="hidden" name="_subject" value="New quote request from procleanbend.com">
+
+            <label>
+              Full Name
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+
+            <label>
+              Phone
+              <input type="tel" name="phone" autocomplete="tel">
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="6" required></textarea>
+            </label>
+
+            <button class="button button--full" type="submit">Send Message</button>
+            <p class="form-status" id="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        ProClean Bend delivers commercial cleaning, deep cleaning, and vacation rental turnovers
+        throughout Bend and Central Oregon.
+      </p>
+      <div class="site-footer__links">
+        <a href="mailto:tia@procleanbend.com">tia@procleanbend.com</a>
+        <a href="tel:15414109602">541-410-9602</a>
+      </div>
+      <p class="site-footer__small">&copy; <span id="year"></span> ProClean Bend</p>
+    </footer>
+  </div>
 </body>
 </html>
