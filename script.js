@@ -154,7 +154,7 @@ if (quoteForm && formStatus) {
       formStatus.textContent = "Message sent. We will be in touch soon.";
     } catch (error) {
       formStatus.classList.add("is-error");
-      formStatus.innerHTML = 'Something went wrong. Please email <a href="mailto:tia@procleanbend.com">tia@procleanbend.com</a> or call <a href="tel:15414109602">541-410-9602</a>.';
+      formStatus.innerHTML = 'Something went wrong. Please email <a href="mailto:tia@procleanbend.com">tia@procleanbend.com</a> or call <a href="tel:14586663168">458-666-3168</a>.';
     } finally {
       if (submitButton instanceof HTMLButtonElement) {
         submitButton.disabled = false;

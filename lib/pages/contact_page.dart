@@ -105,7 +105,7 @@ class _ContactPageState extends State<ContactPage> {
                   const SizedBox(height: 30),
 
                   const Text(
-                    '📧 tia@procleanbend.com\n📞 541-410-9602',
+                    '📧 tia@procleanbend.com\n📞 458-666-3168',
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 16, height: 1.6),
                   ),
